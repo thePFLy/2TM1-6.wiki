@@ -1,6 +1,6 @@
 ##  Cahier des charges: Projet Kot
 
-###  Présentation du client
+###  - Présentation du client
 
 
 ### Contexte et définition du problème
