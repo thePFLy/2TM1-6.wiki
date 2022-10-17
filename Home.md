@@ -1,4 +1,4 @@
-##  Cahier Cahier des charges: Projet Kot
+##  Cahier des charges: Projet Kot
 
 ###  Présentation du client
 
