@@ -3,22 +3,22 @@
 ###  - Présentation du client
 
 
-### Contexte et définition du problème
+### - Contexte et définition du problème
 
 
-### Objectifs du projet
+### - Objectifs du projet
 
 
-### Besoins métier
+### - Besoins métier
 
 
-### Contraintes techniques
+### - Contraintes techniques
 
 
-### Méthodes de planning
+### - Méthodes de planning
 
 
-### MVP
+### - MVP
 
 
-### Cadre budgétaire
+### - Cadre budgétaire
