@@ -1,24 +1,24 @@
-# Cahier Cahier des charges: Projet Kot
+##  Cahier Cahier des charges: Projet Kot
 
-## Présentation du client
-
-
-## Contexte et définition du problème
+###  Présentation du client
 
 
-## Objectifs du projet
+### Contexte et définition du problème
 
 
-## Besoins métier
+### Objectifs du projet
 
 
-## Contraintes techniques
+### Besoins métier
 
 
-## Méthodes de planning
+### Contraintes techniques
 
 
-## MVP
+### Méthodes de planning
 
 
-Cadre budgétaire
+### MVP
+
+
+### Cadre budgétaire
